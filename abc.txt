@@ -1,2 +1,3 @@
 hello welcome to github
 changes doing for version 2 commit
+diff b/w working area and local repo
